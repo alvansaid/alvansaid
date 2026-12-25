@@ -1,15 +1,28 @@
-👋 **Hi, I’m @alvansaid**
+👋 Hi, I'm Alva
 
-Welcome to my github profile!
-- 💼 Currently I am a data analyst, in agriculture business, with experienced from various industry including CRM, government project, telecommunication, and internet service provider.
-- 🏫 A bachelor degree of Mathematics from University of Indonesia
-- 👀 I’m interested in mathematics modelling, including machine learning, data analytics, and deep learning
-- 🌱 I’m currently exploring data analytics in the world as data have become a core of digital business these days.
-- 📊 There are some examples of my latest projects in my github, you can come to my journey story here:
-https://github.com/alvansaid/my-data-analytics-journey
-hope it helped everyone and we can learn together!
+Analytics Engineer building data systems for sustainable supply chains. I turn messy, scattered data into pipelines, databases and dashboards that people can actually act on.
 
-<!---
-alvansaid/alvansaid is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+• 💼 Currently at PT SMART Tbk, building traceability and deforestation-verification data systems for palm oil supply chains (NDPE, EUDR) across 500+ mills.
+• 🧭 Before that, 4 years as a data analyst at Telkom Indonesia: national public health data (400M+ records), e-commerce, CRM, and internet service products.
+• 🏫 Bachelor of Mathematics, University of Indonesia.
+• 🌱 Currently exploring practical LLM applications: making AI reliable enough for real business decisions.
+• 🤝 Open to remote work and freelance projects in data engineering, analytics and AI automation.
+
+🛠️ Tools I use
+
+SQL · Python · PostgreSQL / PostGIS · BigQuery · MongoDB · Git · Docker · Metabase · Looker Studio · Tableau · Streamlit · LangChain
+
+📌 Featured projects
+
+• Let Your LLM Describe, Not Decide: classifying houses from photos with gpt-4o-mini. Letting the model describe and a plain rule decide fixed the borderline cases.
+• My Data Analytics Journey: earlier projects and notes from learning data analytics.
+
+✍️ Writing
+
+• Let Your LLM Describe, Not Decide on Medium <!-- replace # with your Medium link -->
+
+📫 Find me
+
+LinkedIn · alvansaid.github.io · alvansaid@gmail.com
+
+Hope something here helps, and let's learn together!
